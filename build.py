@@ -1,6 +1,6 @@
 import re,json,pathlib,html,shutil
 # Коды подтверждения: вставьте только значение из content="..." между кавычками
-GOOGLE=''
+GOOGLE='tmOKFpLOpzXXHxD0Sl1IlCuN53bvE8dNRN8Ksw3qVzg'
 YANDEX=''
 BING=''
 U='https://digital-playground.gwzk4vwfyh-d4e.workers.dev'
