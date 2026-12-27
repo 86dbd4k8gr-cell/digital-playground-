@@ -1,7 +1,7 @@
 import re,json,pathlib,html,shutil
 # Коды подтверждения: вставьте только значение из content="..." между кавычками
 GOOGLE='tmOKFpLOpzXXHxD0Sl1IlCuN53bvE8dNRN8Ksw3qVzg'
-YANDEX=''
+YANDEX='654d17747346a7c3'
 BING=''
 U='https://digital-playground.gwzk4vwfyh-d4e.workers.dev'
 app=open('app.html',encoding='utf-8').read(); out=pathlib.Path('dist'); out.mkdir(exist_ok=True)
